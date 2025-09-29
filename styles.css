@@ -1,5 +1,7 @@
 :root {
 	--bg-color: #0b0f14;
+
+	font-family: "Roboto", sans-serif;
 }
 
 * {
@@ -8,5 +10,17 @@
 
 body {
 	background-color: var(--bg-color);
+	color: white;
 	margin: 0;
+}
+
+main {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.text-h1 {
+	font-size: 2rem;
+	font-weight: bold;
 }
